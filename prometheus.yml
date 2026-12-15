@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 2s
+  scrape_timeout: 1s
+
+scrape_configs:
+  - job_name: "wemos_hcsr04"
+    metrics_path: /metrics
+    scrape_interval: 2s
+    scrape_timeout: 1s
+    static_configs:
+      - targets:
+          - "192.168.0.103:80"
+        labels:
+          device: "wemos_d1_mini"
+          place: "livingroom"
